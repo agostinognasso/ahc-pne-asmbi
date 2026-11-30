@@ -1,0 +1,29 @@
+Test automatici WP4 — 2026-11-30 17:06
+Lista dei termini MD5 37d0015c15cf02ea9d7595b0005e01d8 (lista congelata il 29/09/2026)
+
+[PASS] P1  Regola: con i confini di parola le sigle ambigue di V4 non si trovano dentro le parole; titoli costruiti (varianti britanniche, trattini, esclusioni, sigle) e canale MeSH (solo major topic) danno le aree attese; lista congelata (MD5) senza termini generici
+        sigle TME/PE/CLI/AMI/CS: sottostringa 5/5, con i confini dentro la parola 0/5, come parola 5/5; titoli costruiti 26/26 come attesi; trattino U+2010 normalizzato sì; generici: 0 descrittori, 0 termini del titolo (23 e 57 controllati); MD5 lista uguale a TERMS_MD5, aree uguali ad AREAS_MD5
+[PASS] P2  Con la regola di V4 l'estratto degli articoli riproduce domain_scores_v3.csv di V4 (tutte le righe AHC x anno x indicatore)
+        24990 righe su 24990 (49 AHC, 51 indicatori); scarto massimo 5.6e-16; 'PE' nei titoli 2015-24: come sottostringa 35.5%, come parola 0.01%
+[PASS] P3  AHC delle coppie (22 principali, 30 con l'estensione): corrispondenza 1:1 tra codice PNE, nome e file OpenAlex; codici di wp1_ahc_codes(); articoli nel periodo di partenza
+        mappa: 49 AHC, 49 codici; estratto: 49 AHC; file nella cartella OpenAlex: cartella non disponibile; coppie: 22 AHC principali, 30 con l'estensione; articoli 2010-14 da 12 (AOUSSN_VANVITELLI) a 3939
+[PASS] P4  Ogni cella principale e dell'estensione ha il moderatore e tutte le varianti; i 41 indicatori ricadono in 24 aree (una per indicatore); ogni area ha termini inclusi
+        celle principali 4323 (22 coppie), estensione 4475 (30 coppie); indicatori 41; aree 24, nelle celle principali 24; termini inclusi per area da 8 a 42
+[PASS] P5  Indice di attivita': in ogni area gli attesi sommano agli osservati e S ha media 0 entro l'AHC (0 senza articoli), in tutte le finestre e varianti; con un altro riferimento S cambia solo di una costante per area, pari a -(log c_g - media log c)
+        22 finestre; |somma n - somma E| relativo max 5.0e-16; |media di S entro l'AHC| max 2.2e-16; riferimento 2015-24: DS dello spostamento entro l'area max 4.3e-16, scarto dalla formula 1.4e-15, spostamenti da -0.41 a 0.41
+[PASS] P6  Senza moderatori ne' coppia x area, mlm_reml sui dati di WP4 riproduce E01 (stime con i due pesi, SE, log-verosimiglianza, componenti salvati da 42 e 50)
+        E01 -0.0334400146 (salvato -0.0334400146); scarti: stime 3.8e-17, SE 4.2e-17, logLik 9.1e-13, componenti 1.7e-16
+[PASS] P7  Moderatore e coppia x area: REML a blocchi = metafor::rma.mv (log-verosimiglianza, componenti, coefficienti, SE), processi; la REML converge
+        scarti: logLik 1.4e-07, componenti 1.0e-06, coefficienti 5.6e-08, SE 2.1e-07 (tolleranze ll 1e-04, comp 0.001, coef 1e-04, se 1e-04); gamma_S -0.23075 e -0.23075; convergenza 0 (relative convergence (4)); tempi 1 s e 11 s
+[PASS] P8  Calibrazione di gamma_S (400 simulazioni sotto H0 dal modello M1): rifiuti al 5% tra 2.5% e 8% per il t del modello, il t con SE CR1 e il wild bootstrap
+        modello 0.033, CR1 0.052, wild 0.045
+[PASS] P9  Incertezza del moderatore: media a posteriori = w n/E + (1 - w) a/b; con 2000 estrazioni la media coincide con S (|z| mediano < 1) e la varianza con quella analitica (rapporto mediano tra 0.95 e 1.05); le 50 estrazioni salvate hanno media 0 entro l'AHC
+        credibilita': scarto 3.6e-15; |z| mediano 0.64; varianza estratta / analitica: mediana 0.998 (10-90%: 0.95-1.05); centramento 5.9e-16; celle principali: affidabilita' di S 0.20 (varianza di S 0.657, varianza a posteriori media 2.669, mediana 0.454), peso dei dati >= 0.5 nel 71%
+[PASS] P10  Famiglia dichiarata: 1 test primario (non aggiustato) e 4 secondari; p secondari aggiustati = Holm calcolato a mano = p.adjust(p, 'holm')
+        primario p 0.274; secondari p 0.647, 0.078, 0.092, 0.662, aggiustati 1.000, 0.312, 0.312, 1.000
+[PASS] P11  Con seed fisso: estrazioni dal posterior EB riproducibili e uguali a quelle salvate in pertinence_moderator.rds; wild bootstrap di gamma_S riproducibile
+        1176 x 50 estrazioni (seed 2026): identiche tra due esecuzioni sì, uguali a quelle salvate sì; wild bootstrap p = 0.2770 e 0.2770 (B = 999)
+[PASS] P12  Sensibilita' senza le aree con precisione del titolo < 0.8 rispetto al MeSH (2010-19): esclude esattamente quelle aree e tiene tutte le altre celle principali; la REML converge
+        aree escluse: ARTERIOPATIA (precisione 0.76), PARTO (precisione 0.73); indicatori esclusi: 37, 204, 318, 513, 514, 515; celle 3688 su 4323 (22 coppie, 218 coppie-anno); convergenza 0
+
+Superati: 12 / 12

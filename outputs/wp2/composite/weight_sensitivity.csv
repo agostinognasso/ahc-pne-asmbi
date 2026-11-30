@@ -1,0 +1,5 @@
+"scheme","label","estrazioni","delta_pesi_uguali","delta_mediana","intervallo_pesi_lo","intervallo_pesi_hi","quota_delta_pos","quota_p_lt_005","quota_sig_pos","quota_sig_neg"
+"flat_a0.5","Dirichlet(0.5): pesi molto dispersi",2000,-0.0818373188149515,-0.0801993700757279,-0.185268895162844,0.0242981829236179,0.0655,0.047,0,0.047
+"flat_a1","Dirichlet(1): uniforme sul simplesso",2000,-0.0818373188149515,-0.0833646054493875,-0.160284660175017,-0.00305254189162388,0.0195,0.028,0,0.028
+"flat_a5","Dirichlet(5): vicino ai pesi uguali",2000,-0.0818373188149515,-0.0811543970833204,-0.118232976740054,-0.0460531844587392,0,0.0025,0,0.0025
+"hier_a1","Gerarchica Dirichlet(1) su ambiti e indicatori",2000,-0.0809477559491937,-0.0861199233054745,-0.201264171380827,0.0431375743770988,0.1035,0.056,0,0.056

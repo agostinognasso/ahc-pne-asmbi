@@ -1,0 +1,40 @@
+"cod","n","domain","descrizione","z_medio_ahc"
+63,116,"Oncology","Intervento chirurgico per TM polmone: mortalità a 30 giorni",0.261964489657285
+82,108,"Oncology","Intervento chirurgico per TM stomaco: mortalità a 30 giorni",0.28056449977697
+606,104,"Oncology","Proporzione di interventi di ricostruzione o inserzione di espansore nel ricovero indice per intervento chirurgico demolitivo per tumore invasivo della mammella",-0.0989980674644981
+34,100,"Cardiovascular","Valvuloplastica o sostituzione di valvole cardiache: mortalità a 30 giorni",-0.250314826813237
+310,94,"Oncology","Intervento chirurgico per TM fegato: mortalità a 30 giorni",0.0748594289010215
+306,86,"Oncology","Intervento chirurgico per TM rene: mortalità a 30 giorni",0.522306432244022
+205,84,"Oncology","Intervento chirurgico per TM prostata: riammissioni a 30 giorni",0.374307689845818
+727,84,"Oncology","Intervento chirurgico di resezione pancreatica per TM: mortalità a 90 giorni",0.0519332024929561
+29,83,"Digestive","Colecistectomia laparoscopica in regime ordinario: altro intervento a 30 giorni",0.281388284809739
+202,74,"Digestive","Proporzione di colecistectomie laparoscopiche in pazienti con colelitiasi in day surgery/one day surgery",-0.193744371938029
+28,73,"Digestive","Colecistectomia laparoscopica in regime ordinario: complicanze a 30 giorni",0.337612191843222
+55,73,"Cardiovascular","Riparazione di aneurisma non rotto dell'aorta addominale: mortalità a 30 giorni",0.430179927884548
+69,71,"Musculoskeletal","Intervento di protesi di ginocchio: riammissioni a 30 giorni",-0.204143549451682
+409,70,"Cardiovascular","Embolia polmonare: mortalità a 30 giorni dal ricovero",-0.222216465669601
+84,68,"Oncology","Intervento chirurgico per TM retto: mortalità a 30 giorni",0.443617067296017
+612,64,"Oncology","Proporzione di nuovi interventi di resezione entro 90 giorni da un intervento chirurgico conservativo per tumore maligno della mammella",-0.128202431628923
+410,59,"Cardiovascular","Embolia polmonare: riammissioni a 30 giorni dal ricovero",-0.440454419989885
+302,56,"Digestive","Colecistectomia laparoscopica: proporzione di ricoveri con degenza post-operatoria inferiore a 3 giorni",0.255958782917788
+515,53,"Cardiovascular","Arteriopatia degli arti inferiori III e IV stadio: mortalità entro 6 mesi dal ricovero",0.176919525946024
+601,53,"Oncology","Intervento chirurgico per tumore cerebrale: mortalità a 30 giorni dall'intervento di craniotomia",0.0889239728764286
+513,49,"Cardiovascular","Arteriopatia degli arti inferiori III e IV stadio: amputazione degli arti inferiori entro 6 mesi dal ricovero",0.201516851938791
+630,48,"Cardiovascular","Bypass aorto-coronarico isolato: mortalità a 30 giorni - con nuove variabili",0.0665694341952031
+79,44,"Musculoskeletal","Intervento di protesi di spalla: riammissioni a 30 giorni",0.119785759428539
+514,41,"Cardiovascular","Arteriopatia degli arti inferiori III e IV stadio: rivascolarizzazione degli arti inferiori entro 6 mesi dal ricovero",0.295821110173647
+602,40,"Urogenital","Insufficienza renale cronica: mortalità a 30 giorni dal ricovero",0.403254477853499
+204,34,"Perinatal","Parto vaginale: ricoveri successivi durante il puerperio",-0.325339116048264
+83,33,"Oncology","Intervento chirurgico per TM colon: mortalità a 30 giorni",-0.165601901632717
+318,29,"Perinatal","Parto con taglio cesareo: ricoveri successivi durante il puerperio",-0.030039719728982
+66,23,"Musculoskeletal","Intervento di protesi di anca: riammissioni a 30 giorni",-0.75443887728598
+95,22,"Cardiovascular","STEMI: Mortalità a 30 giorni",0.800247311150971
+18,20,"Cerebrovascular","Ictus ischemico: mortalità a 30 giorni",0.882198043145425
+19,20,"Cerebrovascular","Ictus ischemico: riammissioni a 30 giorni",0.0163550470949393
+21,20,"Respiratory","BPCO riacutizzata: mortalità a 30 giorni",0.611664081065047
+22,20,"Respiratory","BPCO riacutizzata: riammissioni ospedaliere a 30 giorni",-0.226473510936548
+37,19,"Perinatal","Proporzione di parti con taglio cesareo primario",-0.370468320143943
+621,10,"Cardiovascular","PTCA",0.338731119593459
+38,6,"Musculoskeletal","Frattura del collo del femore: mortalità a 30 giorni",0.209021407379011
+15,3,"Cardiovascular","Scompenso cardiaco congestizio-mortalità",-1.0428128255163
+201,3,"Cardiovascular","Scompenso cardiaco congestizio-riammissioni",1.09769659940612

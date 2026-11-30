@@ -1,0 +1,27 @@
+"codice","namehosp","regione_nome","tipologia","motivo","posti_letto","max_posti_letto_regione","k_pne","delta_vs_regione","controlli_confrontabili"
+1090901,"Ospedale San Giovanni Battista Molinette","Piemonte","A.O. INTEGRATA CON L'UNIVERSITA'","nessun controllo entro caliper nella regione",1142,711,28,0.187847916186708,25
+3092201,"Fond.Irccs  Istit.Naz.Le Tumori","Lombardia","ISTITUTO DI RICOVERO E CURA A CARATTERE SCIENTIFICO - FONDAZIONE","abbinato, ma meno di 5 indicatori in comune in ogni anno",368,1211,5,0.046338193232074,6
+3092301,"Fond.Irccs Ist.Naz.Neurologico C.Besta","Lombardia","ISTITUTO DI RICOVERO E CURA A CARATTERE SCIENTIFICO - FONDAZIONE","abbinato, ma meno di 5 indicatori in comune in ogni anno",198,1211,1,NA,NA
+5090101,"Azienda Ospedale - Universita' Padova","Veneto","AZIENDA OSPEDALIERA","nessun controllo entro caliper nella regione",1452,935,34,0.0274646168759466,32
+5095201,"Iov","Veneto","ISTITUTO DI RICOVERO E CURA A CARATTERE SCIENTIFICO - PUBBLICO","abbinato, ma meno di 5 indicatori in comune in ogni anno",120,935,2,NA,NA
+6090101,"Irccs  Burlo Garofolo","Friuli Venezia Giulia","ISTITUTO DI RICOVERO E CURA A CARATTERE SCIENTIFICO - PUBBLICO","abbinato, ma meno di 5 indicatori in comune in ogni anno",175,1010,3,NA,NA
+6090201,"Centro Riferimento Oncologico","Friuli Venezia Giulia","ISTITUTO DI RICOVERO E CURA A CARATTERE SCIENTIFICO - PUBBLICO","abbinato, ma meno di 5 indicatori in comune in ogni anno",139,1010,3,NA,NA
+7090101,"Irccs Ospedale Policlinico San Martino","Liguria","ISTITUTO DI RICOVERO E CURA A CARATTERE SCIENTIFICO - PUBBLICO","nessun controllo entro caliper nella regione",1318,467,33,0.0969859840938415,8
+7094001,"Ist.G.Gaslini","Liguria","ISTITUTO DI RICOVERO E CURA A CARATTERE SCIENTIFICO - PUBBLICO","abbinato, ma meno di 5 indicatori in comune in ogni anno",332,467,3,NA,NA
+8002107,"Istituto In Tecnologie Avanzate","Emilia-Romagna","OSPEDALE A GESTIONE DIRETTA","abbinato, ma meno di 5 indicatori in comune in ogni anno",195,631,5,NA,NA
+8015301,"Istituto Delle Scienze Neurologiche","Emilia-Romagna","ISTITUTO DI RICOVERO E CURA A CARATTERE SCIENTIFICO - PUBBLICO","abbinato, ma meno di 5 indicatori in comune in ogni anno",113,631,3,NA,NA
+8090201,"Azienda Ospedaliero-Universitaria","Emilia-Romagna","A.O. INTEGRATA CON L'UNIVERSITA'","nessun controllo entro caliper nella regione",1144,631,34,0.185987389725412,25
+8090801,"Irccs Policlinico S. Orsola","Emilia-Romagna","ISTITUTO DI RICOVERO E CURA A CARATTERE SCIENTIFICO - PUBBLICO","nessun controllo entro caliper nella regione",1573,631,34,-0.035688624706717,25
+8096001,"Istituto Ortopedico Rizzoli","Emilia-Romagna","ISTITUTO DI RICOVERO E CURA A CARATTERE SCIENTIFICO - PUBBLICO","abbinato, ma meno di 5 indicatori in comune in ogni anno",324,631,3,0.782645146826688,1
+9090101,"Azienda Ospedaliero-Universitaria Pisana","Toscana","A.O. INTEGRATA CON L'UNIVERSITA'","nessun controllo entro caliper nella regione",1213,547,35,0.169522798376066,25
+9090301,"Az. Ospedaliero - Universitaria Careggi","Toscana","A.O. INTEGRATA CON L'UNIVERSITA'","nessun controllo entro caliper nella regione",1326,547,35,0.228171762710259,25
+9090401,"Azienda Ospedaliera Meyer","Toscana","ISTITUTO DI RICOVERO E CURA A CARATTERE SCIENTIFICO - PUBBLICO","nessun indicatore PNE incluso dal 2015",245,NA,NA,NA,NA
+11090501,"Stabilimento  Umberto I - G. M. Lancisi","Marche","A.O. INTEGRATA CON L'UNIVERSITA'","nessun controllo entro caliper nella regione",583,365,31,0.30327879061489,10
+11092101,"Stabilimento Inrca Di Ancona","Marche","ISTITUTO DI RICOVERO E CURA A CARATTERE SCIENTIFICO - PUBBLICO","abbinato, ma meno di 5 indicatori in comune in ogni anno",179,365,7,0.150694226773612,5
+12090801,"Ifo - Istituto Regina Elena","Lazio","ISTITUTO DI RICOVERO E CURA A CARATTERE SCIENTIFICO - PUBBLICO","abbinato, ma meno di 5 indicatori in comune in ogni anno",254,947,6,-0.0738801827277843,4
+15091001,"Istituto Nazionale Tumori Di Napoli","Campania","ISTITUTO DI RICOVERO E CURA A CARATTERE SCIENTIFICO - PUBBLICO","abbinato, ma meno di 5 indicatori in comune in ogni anno",230,850,6,0.141453110766628,4
+16090101,"Istituto Tumori Giovanni Paolo Ii","Puglia","ISTITUTO DI RICOVERO E CURA A CARATTERE SCIENTIFICO - PUBBLICO","abbinato, ma meno di 5 indicatori in comune in ogni anno",130,632,2,NA,NA
+16090201,"Irccs  Saverio De Bellis","Puglia","ISTITUTO DI RICOVERO E CURA A CARATTERE SCIENTIFICO - PUBBLICO","abbinato, ma meno di 5 indicatori in comune in ogni anno",97,632,6,-0.00270194848119461,3
+16090701,"Consorziale Policlinico Bari","Puglia","A.O. INTEGRATA CON IL S.S.N.","nessun controllo entro caliper nella regione",1108,632,31,0.404040104218658,22
+17091001,"C.R.O.B. - Irccs","Basilicata","ISTITUTO DI RICOVERO E CURA A CARATTERE SCIENTIFICO - PUBBLICO","abbinato, ma meno di 5 indicatori in comune in ogni anno",102,637,3,NA,NA
+19096002,"Presidio Ospedaliero Piemonte","Sicilia","ISTITUTO DI RICOVERO E CURA A CARATTERE SCIENTIFICO - PUBBLICO","abbinato, ma meno di 5 indicatori in comune in ogni anno",96,697,4,0.0238661092157592,18

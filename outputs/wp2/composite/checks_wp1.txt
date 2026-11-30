@@ -1,0 +1,18 @@
+Test automatici WP1 — 2026-11-30 17:00
+
+[PASS] W1  Set finale: 41 indicatori in 8 ambiti, senza duplicati ne' indicatori di area; 34 letto come 35
+        41 indicatori; ambiti: Cardiovascular=13, Cerebrovascular=2, Digestive=4, Musculoskeletal=5, Oncology=11, Perinatal=3, Respiratory=2, Urogenital=1
+[PASS] W2  z principali: media 0 e sd 1 entro anno x indicatore nel riferimento
+        max |media| = 5.6e-16; max |sd - 1| = 1.1e-15
+[PASS] W3  Composito: rho < 0 con le mortalita' (15, 620, 18, 21, 38), rho > 0 con femore entro 48h (640)
+        15=-0.430; 620=-0.407; 18=-0.364; 21=-0.412; 38=-0.400; 640=+0.380
+[PASS] W4  Differenza per coppia-anno ricalcolata a mano (3 casi) = funzione
+        max scarto = 0.0e+00
+[PASS] W5  Funzione dei pesi con pesi uguali = stima principale (piatta e gerarchica)
+        piatta -0.081837 vs -0.081837; gerarchica -0.080948 vs -0.080948
+[PASS] W6  Bootstrap senza perturbazione ne' ricampionamento = stima principale
+        -0.081837 vs -0.081837
+[PASS] W8  Pesi rinormalizzati su K = 7 indicatori: media 1/K e varianza (K-1)/(K^2 (K+1))
+        max errore relativo: media 0.008, varianza 0.017
+
+Superati: 7 / 7

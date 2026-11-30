@@ -1,0 +1,19 @@
+"modello","componente","natura","varianza","ds","quota","emivita_anni"
+"E01 tutti gli indicatori","coppia","persistente",0.0117448675544704,0.10837374015171,0.00647701516694497,NA
+"E01 tutti gli indicatori","coppia x indicatore, costante","persistente",0.326375053283852,0.571292441122629,0.179988080787456,NA
+"E01 tutti gli indicatori","coppia x indicatore, AR(1)","si attenua",0.384160792593111,0.619807060780297,0.211855541889368,1.66635920853458
+"E01 tutti gli indicatori","coppia x anno","transitoria",2.65535153328059e-10,1.62952494098145e-05,1.46436322715983e-10,NA
+"E01 tutti gli indicatori","cella","transitoria",0.00648135653533555,0.0805068725969128,0.00357431400456856,NA
+"E01 tutti gli indicatori","campionaria (media delle varianze note)","campionaria",1.08455274403732,1.04141862093844,0.598105048005226,NA
+"E05 esiti","coppia","persistente",0.0198393083653833,0.140852079733965,0.0117378746129679,NA
+"E05 esiti","coppia x indicatore, costante","persistente",0.212578264359074,0.461062104666036,0.125771370984029,NA
+"E05 esiti","coppia x indicatore, AR(1)","si attenua",0.173840930857564,0.416942359154793,0.102852529504916,2.91029010129705
+"E05 esiti","coppia x anno","transitoria",0.00236585959067553,0.0486401027000924,0.00139975460413187,NA
+"E05 esiti","cella","transitoria",1.27864985283026e-11,3.57582137813155e-06,7.56509822318172e-12,NA
+"E05 esiti","campionaria (media delle varianze note)","campionaria",1.28157160665942,1.13206519541033,0.75823847028639,NA
+"E06 processi","coppia","persistente",0.041313974884359,0.203258394376122,0.025526949549145,NA
+"E06 processi","coppia x indicatore, costante","persistente",0.546306735912348,0.739125656375388,0.337550296843314,NA
+"E06 processi","coppia x indicatore, AR(1)","si attenua",0.748915723585463,0.865399170085957,0.462737704276555,2.2432508752631
+"E06 processi","coppia x anno","transitoria",0,0,0,NA
+"E06 processi","cella","transitoria",0,0,0,NA
+"E06 processi","campionaria (media delle varianze note)","campionaria",0.281908997369106,0.530951031046278,0.174185049330987,NA

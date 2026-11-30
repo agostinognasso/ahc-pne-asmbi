@@ -1,0 +1,39 @@
+"subclass","regione","codice_ahc","ahc","codice_ctrl","controllo","distanza","posti_letto_ahc","posti_letto_ctrl","reparti_ahc","reparti_ctrl","k_pne_ahc","k_pne_ctrl"
+1,"Piemonte",1090401,"Azienda Ospedaliero Universitaria S.Luigi",1000901,"Ospedale Sant'andrea",0.934578050817021,412,301,35,26,18,17
+2,"Piemonte",1090501,"Osp. Maggiore Della Carita'",1090701,"Osp.Civile Ss.Antonio E Biagio",1.39027336445422,638,498,50,38,32,25
+3,"Lombardia",3092201,"Fond.Irccs  Istit.Naz.Le Tumori",3091101,"Istituto Ortopedico Gaetano Pini - Milano",1.75029471103559,368,390,27,18,5,3
+4,"Lombardia",3092301,"Fond.Irccs Ist.Naz.Neurologico C.Besta",3013301,"Ospedale Pesenti Fenaroli",2.02248151779995,198,186,14,9,1,5
+5,"Lombardia",3092401,"Policlinico S. Matteo",3090101,"Ospedale Di Circolo E Fondazione Macchi",0.887392715319072,838,579,53,33,31,29
+6,"Lombardia",3092501,"Fondaz.Irccs Ca' Granda - Ospedale Maggiore",3091301,"Ospedale Ca' Granda-Niguarda",1.71780288030524,976,1051,44,60,26,29
+7,"Lombardia",3092601,"Fondazione Irccs San Gerardo Dei Tintori",3090801,"Ospedale Di Cremona",0.595817481031875,704,544,32,26,27,26
+8,"Veneto",5091201,"Aoui Verona Borgo Trento",5050201,"Ospedale Di  Treviso",1.00118546025878,913,935,42,37,31,28
+9,"Veneto",5095201,"Iov",5050802,"Ospedale Di Noventa",4.18848229362301,120,97,5,4,2,4
+10,"Friuli Venezia Giulia",6090101,"Irccs  Burlo Garofolo",6004302,"Po Gorizia E Monfalcone Sede Monfalcone",2.58921480589756,175,201,13,11,3,11
+11,"Friuli Venezia Giulia",6090201,"Centro Riferimento Oncologico",6004201,"P.O. San Vito Al T. Sede Di S. Vito Al T",2.77752080151807,139,172,9,8,3,7
+12,"Liguria",7094001,"Ist.G.Gaslini",7005804,"Stabilimento San Bartolomeo",2.7231679559315,332,245,23,13,3,10
+13,"Emilia-Romagna",8002107,"Istituto In Tecnologie Avanzate",8005302,"Ospedale Bellaria",2.05567376995749,195,147,29,16,5,6
+14,"Emilia-Romagna",8015301,"Istituto Delle Scienze Neurologiche",8005309,"Ospedale  S.Salvatore",2.03769717484422,113,104,15,10,3,4
+15,"Emilia-Romagna",8090401,"Azienda Ospedaliero-Universitaria",8000401,"Ospedale  Guglielmo Da Saliceto",0.566327512676088,691,563,38,31,24,21
+16,"Emilia-Romagna",8090901,"Azienda Ospedaliero-Universitaria",8007201,"Ospedale  Santa Maria Delle Croci",1.08892458949573,710,576,40,32,28,24
+17,"Emilia-Romagna",8096001,"Istituto Ortopedico Rizzoli",8007901,"Ospedale  Umberto I",2.17479173889787,324,283,23,25,3,10
+18,"Toscana",9090201,"Azienda Ospedaliera Universitaria Senese",9060801,"Nuovo Ospedale Di Prato S.Stefano",1.88056249205487,712,547,64,33,29,27
+19,"Umbria",10090101,"Azienda Ospedaliera Di Perugia",10090201,"Azienda Ospedaliera  S. Maria",1.21889073005183,766,527,46,43,34,29
+20,"Marche",11092101,"Stabilimento Inrca Di Ancona",11000301,"Stabilimento Di Civitanova M.",1.47512234482903,179,182,12,15,7,11
+21,"Lazio",12090601,"Policlinico Umberto Primo",12090101,"Az.Osp.San Camillo-Forlanini",1.56699743762629,1299,947,99,72,28,28
+22,"Lazio",12090801,"Ifo - Istituto Regina Elena",12021601,"Ospedale  F. Spaziani",1.64408435864833,254,317,18,19,6,11
+23,"Lazio",12091901,"Azienda Ospedaliera Sant'andrea",12028501,"Presidio San Filippo Neri",1.03843617765631,453,388,42,29,24,24
+24,"Lazio",12092001,"Az. Osp. Univ. Policlinico Tor Vergata",12026701,"Ospedale Sandro Pertini",2.35474434631765,526,368,17,24,24,22
+25,"Campania",15090401,"A.O. Oo.Rr. S. Giovanni Di Dio E Ruggi D'aragona",15090501,"Azienda Ospedaliera S. G. Moscati",1.12635664105111,645,572,40,48,23,24
+26,"Campania",15090801,"Azienda Ospedaliera Universitaria Unicam",15090601,"Presidio Ospedaliero Rummo",3.43341640873169,467,475,66,39,8,18
+27,"Campania",15090901,"A.O.U.  Federico II  Di Napoli",15090301,"Monaldi",1.52414061482762,796,566,42,46,21,20
+28,"Campania",15091001,"Istituto Nazionale Tumori Di Napoli",15015401,"P.O. Umberto I",3.09041314323933,230,337,8,22,6,16
+29,"Puglia",16090101,"Istituto Tumori Giovanni Paolo Ii",16016401,"Ospedale Manfredonia",0.83066204983922,130,144,8,9,2,2
+30,"Puglia",16090201,"Irccs  Saverio De Bellis",16016801,"Ospedale Castellaneta",1.50555729770004,97,102,4,6,6,7
+31,"Puglia",16091001,"Ospedali Riuniti Di Foggia",16017001,"Ospedale Perrino",1.27178994030275,750,513,50,26,27,22
+32,"Basilicata",17091001,"C.R.O.B. - Irccs",17090104,"Ospedale Civile Villa D'agri",1.6407039920158,102,128,11,9,3,6
+33,"Sicilia",19092301,"Presidio Ospedaliero Gaspare Rodolico",19030601,"P.O. Sant'elia (Ex Ao)",0.634872591398165,375,340,31,25,18,18
+34,"Sicilia",19092501,"Azienda Osp. Univ. G. Martino",19092204,"Nuovo Ospedale Garibaldi - Nesima",2.21024192129745,537,425,66,32,20,17
+35,"Sicilia",19092801,"Az.Osp.Univ.P.Giaccone",19092101,"A.O. Per L'emergenza Cannizzaro",1.32797465784397,556,555,50,38,23,21
+36,"Sicilia",19096002,"Presidio Ospedaliero Piemonte",19034301,"P.O. Di Maria",2.25085574875836,96,85,6,8,4,4
+37,"Sardegna",20090501,"Stabilimento Cliniche Di San Pietro",20003101,"P.O. Ss. Trinita'",1.6019179144228,495,343,26,18,11,11
+38,"Sardegna",20090602,"Policlinico Monserrato",20001701,"P.O.  San Francesco",1.04351999164174,375,400,22,21,17,15

@@ -1,0 +1,9 @@
+"ruolo","test","stima","p","p_holm"
+"primario","Tutti gli indicatori: omogeneita' tra anni (F)",0.581392471567076,0.797488292530776,0.797488292530776
+"secondario","Tutti gli indicatori: 2020-21 meno 2015-19",0.0139631471908751,0.7599,1
+"secondario","Tutti gli indicatori: 2022-24 meno 2015-19",-0.015242164905341,0.7318,1
+"secondario","Tutti gli indicatori: trend annuo",-0.000402189783392238,0.9475,1
+"secondario","Tutti gli indicatori: varianza delle pendenze di coppia (LR)",0.227374836134913,0.76300706002809,1
+"secondario","Esiti: 2020-21 meno 2015-19",0.0509847140284953,0.271,1
+"secondario","Esiti: 2022-24 meno 2015-19",-0.0312015345156081,0.4962,1
+"secondario","Esiti: trend annuo",-0.00388821062659692,0.6014,1

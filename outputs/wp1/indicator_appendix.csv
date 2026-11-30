@@ -1,0 +1,52 @@
+"cod","code_data","domain","tipo","descrizione","direction","available","included","in_v5","motivo_esclusione","anni","osservazioni","n_mediano","quota_n_lt20"
+15,15,"Cardiovascular","esito","Scompenso cardiaco congestizio-mortalità",-1,TRUE,TRUE,TRUE,NA,"2015-2024",3842,181,0.01
+34,35,"Cardiovascular","esito","Valvuloplastica o sostituzione di valvole cardiache: mortalità a 30 giorni",-1,TRUE,TRUE,FALSE,NA,"2015-2024",532,180,0
+55,55,"Cardiovascular","esito","Riparazione di aneurisma non rotto dell'aorta addominale: mortalità a 30 giorni",-1,TRUE,TRUE,TRUE,NA,"2015-2024",583,56,0.03
+95,95,"Cardiovascular","esito","STEMI: Mortalità a 30 giorni",-1,TRUE,TRUE,TRUE,NA,"2015-2024",1838,142,0.01
+201,201,"Cardiovascular","esito","Scompenso cardiaco congestizio-riammissioni",-1,TRUE,TRUE,TRUE,NA,"2015-2024",3604,147,0
+409,409,"Cardiovascular","esito","Embolia polmonare: mortalità a 30 giorni dal ricovero",-1,TRUE,TRUE,TRUE,NA,"2015-2024",1181,74,0.01
+410,410,"Cardiovascular","esito","Embolia polmonare: riammissioni a 30 giorni dal ricovero",-1,TRUE,TRUE,TRUE,NA,"2015-2024",1097,70,0
+513,513,"Cardiovascular","esito","Arteriopatia degli arti inferiori III e IV stadio: amputazione degli arti inferiori entro 6 mesi dal ricovero",-1,TRUE,TRUE,TRUE,NA,"2015-2024",579,42,0.1
+514,514,"Cardiovascular","processo","Arteriopatia degli arti inferiori III e IV stadio: rivascolarizzazione degli arti inferiori entro 6 mesi dal ricovero",1,TRUE,TRUE,TRUE,NA,"2015-2024",736,38,0.13
+515,515,"Cardiovascular","esito","Arteriopatia degli arti inferiori III e IV stadio: mortalità entro 6 mesi dal ricovero",-1,TRUE,TRUE,TRUE,NA,"2015-2024",855,40,0.1
+620,620,"Cardiovascular","esito","AMI mortality 30gg",-1,TRUE,TRUE,TRUE,NA,"2020-2024",1556,199,0
+621,621,"Cardiovascular","processo","PTCA",1,TRUE,TRUE,TRUE,NA,"2020-2024",949,137,0
+630,630,"Cardiovascular","esito","Bypass aorto-coronarico isolato: mortalità a 30 giorni - con nuove variabili",-1,TRUE,TRUE,TRUE,NA,"2020-2024",229,130,0
+18,18,"Cerebrovascular","esito","Ictus ischemico: mortalità a 30 giorni",-1,TRUE,TRUE,TRUE,NA,"2015-2024",2232,183,0
+19,19,"Cerebrovascular","esito","Ictus ischemico: riammissioni a 30 giorni",-1,TRUE,TRUE,TRUE,NA,"2015-2024",2171,174,0
+28,28,"Digestive","esito","Colecistectomia laparoscopica in regime ordinario: complicanze a 30 giorni",-1,TRUE,TRUE,TRUE,NA,"2015-2024",2655,105,0.01
+29,29,"Digestive","esito","Colecistectomia laparoscopica in regime ordinario: altro intervento a 30 giorni",-1,TRUE,TRUE,TRUE,NA,"2015-2024",2168,113,0
+202,202,"Digestive","processo","Proporzione di colecistectomie laparoscopiche in pazienti con colelitiasi in day surgery/one day surgery",1,TRUE,TRUE,TRUE,NA,"2015-2024",2533,84,0.02
+229,229,"Digestive","esito","Ospedalizzazione per colecistectomia in pazienti con calcolosi senza complicazioni",-1,FALSE,FALSE,FALSE,"indicatore di area: struttura non identificabile",NA,NA,NA,NA
+302,302,"Digestive","processo","Colecistectomia laparoscopica: proporzione di ricoveri con degenza post-operatoria inferiore a 3 giorni",1,TRUE,TRUE,TRUE,NA,"2015-2024",3418,97,0.02
+998,998,"Digestive","processo","Proporzione di colecistectomie laparoscopiche eseguite in reparti con volume di attività superiore a 90 interventi annui (UO coerente)",1,FALSE,FALSE,FALSE,"tasso aggiustato non disponibile",NA,NA,NA,NA
+38,38,"Musculoskeletal","esito","Frattura del collo del femore: mortalità a 30 giorni",-1,TRUE,TRUE,TRUE,NA,"2015-2024",3633,156,0
+65,65,"Musculoskeletal","esito","Intervento di artroscopia del ginocchio: reintervento entro 6 mesi",-1,FALSE,FALSE,FALSE,"indicatore di area: struttura non identificabile",NA,NA,NA,NA
+66,66,"Musculoskeletal","esito","Intervento di protesi di anca: riammissioni a 30 giorni",-1,TRUE,TRUE,TRUE,NA,"2015-2024",3174,108,0
+68,68,"Musculoskeletal","processo","Frattura della tibia e perone: tempi di attesa per intervento chirurgico",-1,FALSE,FALSE,FALSE,"non e' un tasso (tempo di attesa)",NA,NA,NA,NA
+69,69,"Musculoskeletal","esito","Intervento di protesi di ginocchio: riammissioni a 30 giorni",-1,TRUE,TRUE,TRUE,NA,"2015-2024",1182,63,0.04
+79,79,"Musculoskeletal","esito","Intervento di protesi di spalla: riammissioni a 30 giorni",-1,TRUE,TRUE,TRUE,NA,"2015-2024",373,22,0.41
+640,640,"Musculoskeletal","processo","Frattura del collo del femore: intervento chirurgico entro 48 ore dall’accesso nella struttura di ricovero",1,TRUE,TRUE,TRUE,NA,"2020-2024",1865,158,0
+63,63,"Oncology","esito","Intervento chirurgico per TM polmone: mortalità a 30 giorni",-1,TRUE,TRUE,TRUE,NA,"2015-2024",398,86.5,0.03
+82,82,"Oncology","esito","Intervento chirurgico per TM stomaco: mortalità a 30 giorni",-1,TRUE,TRUE,TRUE,NA,"2015-2024",359,34,0.13
+83,83,"Oncology","esito","Intervento chirurgico per TM colon: mortalità a 30 giorni",-1,TRUE,TRUE,TRUE,NA,"2015-2024",2256,56,0.05
+84,84,"Oncology","esito","Intervento chirurgico per TM retto: mortalità a 30 giorni",-1,TRUE,TRUE,TRUE,NA,"2015-2024",171,32,0.21
+205,205,"Oncology","esito","Intervento chirurgico per TM prostata: riammissioni a 30 giorni",-1,TRUE,TRUE,TRUE,NA,"2015-2024",839,80,0.03
+306,306,"Oncology","esito","Intervento chirurgico per TM rene: mortalità a 30 giorni",-1,TRUE,TRUE,TRUE,NA,"2015-2024",462,50,0.09
+310,310,"Oncology","esito","Intervento chirurgico per TM fegato: mortalità a 30 giorni",-1,TRUE,TRUE,TRUE,NA,"2015-2024",249,45,0.07
+556,556,"Oncology","processo","Proporzione di interventi per tumore maligno della mammella eseguiti in reparti con volume di attività superiore a 135 interventi annui (UO coerente)",1,FALSE,FALSE,FALSE,"tasso aggiustato non disponibile",NA,NA,NA,NA
+601,601,"Oncology","esito","Intervento chirurgico per tumore cerebrale: mortalità a 30 giorni dall'intervento di craniotomia",-1,TRUE,TRUE,TRUE,NA,"2015-2024",787,76,0.05
+605,605,"Oncology","esito","Proporzione di nuovi interventi di resezione entro 120 giorni da un intervento chirurgico conservativo per tumore maligno della mammella",-1,TRUE,FALSE,TRUE,"duplicato: versione a 120 giorni di 612 (90 giorni)","2015-2024",1722,111,0.01
+606,606,"Oncology","processo","Proporzione di interventi di ricostruzione o inserzione di espansore nel ricovero indice per intervento chirurgico demolitivo per tumore invasivo della mammella",1,TRUE,TRUE,TRUE,NA,"2015-2024",1281,42,0.14
+612,612,"Oncology","esito","Proporzione di nuovi interventi di resezione entro 90 giorni da un intervento chirurgico conservativo per tumore maligno della mammella",-1,TRUE,TRUE,TRUE,NA,"2015-2024",1877,105,0.02
+652,652,"Oncology","esito","Intervento chirurgico per TM prostata: riammissioni a 30 giorni - con nuove variabili",-1,TRUE,FALSE,TRUE,"duplicato: nuova versione di 205, solo 2020-2024","2020-2024",445,88,0.02
+661,661,"Oncology","esito","Proporzione di interventi di ricostruzione o inserzione di espansore nel ricovero indice per intervento chirurgico demolitivo per tumore invasivo della mammella - con nuove variabili",1,TRUE,FALSE,TRUE,"duplicato: nuova versione di 606, solo 2020-2024","2020-2024",633,46,0.09
+727,727,"Oncology","esito","Intervento chirurgico di resezione pancreatica per TM: mortalità a 90 giorni",-1,TRUE,TRUE,TRUE,NA,"2015-2024",293,31,0.2
+324,324,"Paediatric","esito","Intervento di appendicectomia laparoscopica in età  pediatrica: riammissioni a 30 giorni",-1,FALSE,FALSE,FALSE,"indicatore di area: struttura non identificabile",NA,NA,NA,NA
+325,325,"Paediatric","esito","Intervento di appendicectomia laparotomica in età  pediatrica: riammissioni a 30 giorni",-1,FALSE,FALSE,FALSE,"indicatore di area: struttura non identificabile",NA,NA,NA,NA
+37,37,"Perinatal","processo","Proporzione di parti con taglio cesareo primario",-1,TRUE,TRUE,TRUE,NA,"2015-2024",3059,711,0
+204,204,"Perinatal","esito","Parto vaginale: ricoveri successivi durante il puerperio",-1,TRUE,TRUE,TRUE,NA,"2015-2024",2525,579,0
+318,318,"Perinatal","esito","Parto con taglio cesareo: ricoveri successivi durante il puerperio",-1,TRUE,TRUE,TRUE,NA,"2015-2024",2375,263,0
+21,21,"Respiratory","esito","BPCO riacutizzata: mortalità a 30 giorni",-1,TRUE,TRUE,TRUE,NA,"2015-2024",3135,114,0.01
+22,22,"Respiratory","esito","BPCO riacutizzata: riammissioni ospedaliere a 30 giorni",-1,TRUE,TRUE,TRUE,NA,"2015-2024",2946,110,0.01
+602,602,"Urogenital","esito","Insufficienza renale cronica: mortalità a 30 giorni dal ricovero",-1,TRUE,TRUE,TRUE,NA,"2015-2024",1680,131,0.02

@@ -1,0 +1,42 @@
+cod,area,area_it,area_en
+620,SCA,Sindrome coronarica acuta e angioplastica,Acute coronary syndrome and PCI
+95,SCA,Sindrome coronarica acuta e angioplastica,Acute coronary syndrome and PCI
+621,SCA,Sindrome coronarica acuta e angioplastica,Acute coronary syndrome and PCI
+15,SCOMPENSO,Scompenso cardiaco,Heart failure
+201,SCOMPENSO,Scompenso cardiaco,Heart failure
+513,ARTERIOPATIA,Arteriopatia degli arti inferiori,Peripheral artery disease
+514,ARTERIOPATIA,Arteriopatia degli arti inferiori,Peripheral artery disease
+515,ARTERIOPATIA,Arteriopatia degli arti inferiori,Peripheral artery disease
+630,BYPASS,Bypass aorto-coronarico,Coronary artery bypass grafting
+409,EMBOLIA,Embolia polmonare,Pulmonary embolism
+410,EMBOLIA,Embolia polmonare,Pulmonary embolism
+55,ANEURISMA,Aneurisma dell'aorta addominale,Abdominal aortic aneurysm
+34,VALVOLE,Chirurgia valvolare,Heart valve surgery
+18,ICTUS,Ictus ischemico,Ischaemic stroke
+19,ICTUS,Ictus ischemico,Ischaemic stroke
+28,COLECISTI,Colecistectomia e calcolosi della colecisti,Cholecystectomy and gallstone disease
+29,COLECISTI,Colecistectomia e calcolosi della colecisti,Cholecystectomy and gallstone disease
+202,COLECISTI,Colecistectomia e calcolosi della colecisti,Cholecystectomy and gallstone disease
+302,COLECISTI,Colecistectomia e calcolosi della colecisti,Cholecystectomy and gallstone disease
+38,FEMORE,Frattura del collo del femore,Hip fracture
+640,FEMORE,Frattura del collo del femore,Hip fracture
+66,PROTESI,"Protesi articolari (anca, ginocchio, spalla)","Joint arthroplasty (hip, knee, shoulder)"
+69,PROTESI,"Protesi articolari (anca, ginocchio, spalla)","Joint arthroplasty (hip, knee, shoulder)"
+79,PROTESI,"Protesi articolari (anca, ginocchio, spalla)","Joint arthroplasty (hip, knee, shoulder)"
+601,TM_CERVELLO,Tumori cerebrali,Brain tumours
+63,TM_POLMONE,Tumore del polmone,Lung cancer
+82,TM_STOMACO,Tumore dello stomaco,Gastric cancer
+83,TM_COLON,Tumore del colon,Colon cancer
+84,TM_RETTO,Tumore del retto,Rectal cancer
+205,TM_PROSTATA,Tumore della prostata,Prostate cancer
+306,TM_RENE,Tumore del rene,Kidney cancer
+310,TM_FEGATO,Tumori del fegato,Liver cancer
+606,TM_MAMMELLA,Tumore della mammella,Breast cancer
+612,TM_MAMMELLA,Tumore della mammella,Breast cancer
+727,TM_PANCREAS,Tumore del pancreas,Pancreatic cancer
+37,PARTO,Parto (cesareo e vaginale),Childbirth (caesarean and vaginal)
+204,PARTO,Parto (cesareo e vaginale),Childbirth (caesarean and vaginal)
+318,PARTO,Parto (cesareo e vaginale),Childbirth (caesarean and vaginal)
+21,BPCO,BPCO,COPD
+22,BPCO,BPCO,COPD
+602,IRC,Insufficienza renale cronica,Chronic kidney disease

@@ -1,0 +1,8 @@
+Test automatici analysis_rev1 — 2026-11-30 16:59
+
+[PASS] T1  Composito: rho < 0 con le mortalita' (15, 620, 18, 21, 38), rho > 0 con femore entro 48h (640)
+        15=-0.448; 620=-0.339; 18=-0.320; 21=-0.353; 38=-0.384; 640=+0.462
+[PASS] T2  Media Dirichlet (R = 1000) = media semplice entro l'errore Monte Carlo; sd Monte Carlo = sd analitica
+        max |scarto|/se_MC = 3.34; mediana |sd_MC/sd_an - 1| = 0.017; cor(media Dirichlet, media semplice) = 0.99979
+
+Superati: 2 / 2

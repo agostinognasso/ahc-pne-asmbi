@@ -1,0 +1,28 @@
+Test automatici D5 (d), modello multilivello — 2026-11-30 17:02
+
+[PASS] ML1  Stderror: nessun valore sentinella residuo; nelle celle non sentinella coincide con lo stderror PNE
+        183 sentinelle ricalcolate (stderror PNE da 1 a 43593); se massimo dopo la correzione 1.94
+[PASS] ML2  Logit standardizzati identici a wp1_z(scale = 'logit') (riga per riga); media 0 e DS 1 sul riferimento in ogni indicatore-anno
+        85404 celle; scarto massimo 0.0e+00; |media| max 7.3e-16; |DS - 1| max 1.0e-15; chiavi duplicate (codice 20005601, privato) 17
+[PASS] ML3  Celle appaiate di D01 = celle comuni del composito di WP2 (stesse chiavi); il composito calcolato sulle celle principali riproduce S08 di WP2
+        4475 celle comuni (WP2: 4475); composito sulle 4323 celle principali -0.061778, S08 -0.061778
+[PASS] ML4  REML a blocchi = metafor::rma.mv (log-verosimiglianza, componenti, coefficienti, SE): struttura CS sulla principale, costante + AR(1) sui processi
+        scarti CS: logLik 6.4e-07, componenti 1.2e-06, coefficienti 1.2e-06, SE 3.9e-07 | costante + AR: 5.1e-08, 1.5e-05, 5.6e-07, 1.9e-06 | tolleranze ll 0.01, comp 0.002, coef 0.001, se 1e-04
+[PASS] ML5  Intercetta a somma zero = media semplice delle differenze per indicatore; stima principale = media con i pesi del composito (pesi con somma 1)
+        pesi uguali -0.016098 = -0.016098; pesi del composito -0.033440 = -0.033440
+[PASS] ML6  Calibrazione (400 simulazioni sotto H0 dal modello E01): tasso di rifiuto al 5% del t del modello e del wild bootstrap tra 2.5% e 8% (estimando principale)
+        principale: modello 0.035, CR1 0.045, wild 0.050 | pesi uguali: modello 0.045, CR1 0.233, wild 0.033
+[PASS] ML7  Modello non pesato, struttura CS: REML a blocchi e lme4 danno la stessa stima e le stesse componenti di varianza (indicatori di processo)
+        b0 -0.15391 (REML a blocchi) e -0.15391 (lme4); varianze 0.0567/0.8975/0.0000/0.6916 e 0.0567/0.8975/0.0000/0.6916
+[PASS] ML8  Cella Vanvitelli 2015 (indicatore 204): peso GLS minore della cella mediana; toglierla sposta la stima di meno di 0.01 (criterio fissato prima della stima)
+        peso / mediana: 0.88 nel modello, 5.75 nel composito; stima -0.0334, senza la cella -0.0318
+[PASS] ML9  Wild bootstrap riproducibile con seed fisso
+        p = 0.4520 e 0.4520 (B = 999)
+[PASS] ML10  Affidabilita': tau2 stimato (REML o DerSimonian-Laird) in tutti gli indicatori-anno; lambda in [0, 1] e mai mancante
+        390 indicatori-anno: REML 390, DL 0, mancanti 0; tau2 = 0 in 46
+[PASS] ML11  Disegni (D01 e i 5 di confronto): il modello usa le stesse coppie e coppie-anno del composito di WP2 (design_effects.csv)
+        D01 22/22 coppie, 218/218 coppie-anno; D04 22/22 coppie, 218/218 coppie-anno; D16 20/20 coppie, 197/197 coppie-anno; D11 31/31 coppie, 309/309 coppie-anno; D12 28/28 coppie, 277/277 coppie-anno; D14 22/22 coppie, 218/218 coppie-anno
+[PASS] ML12  REML a blocchi della principale da valori iniziali diversi: stessa log-verosimiglianza, stesse componenti, stessa stima; tutte le REML a blocchi convergono
+        logLik -6205.3014 e -6205.3014; phi 0.6597 e 0.6597; stima -0.03344 e -0.03344; REML a blocchi convergenti 16 su 16
+
+Superati: 12 / 12
